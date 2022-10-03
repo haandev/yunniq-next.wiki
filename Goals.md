@@ -4,10 +4,10 @@ Since all possibilities will be created on-the-fly, it is aimed to gain new capa
 
 goals:
 *The query criteria on the model should be extensible (
-not just id for example
-/langcode/modelname/:id/
-/langcode/modelname/:id/:ownCriteria1/ownCriteria2
-/langcode/modelname/:id/:ownCriteria1/customCriteria
+not just id for example  
+/langcode/modelname/:id/  
+/langcode/modelname/:id/:ownCriteria1/ownCriteria2  
+/langcode/modelname/:id/:ownCriteria1/customCriteria  
 
 When associating other models on the layout designer, [own field, custom field] )
 *When associating the model, according to what the sub-model will come:
